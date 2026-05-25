@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruper-Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/RuperModded_Shop.png">
+</head>
+
+<body>
+    <button onclick="enterName()" class="btn">Click here to put ur name</button>
+    <div class ="bienvenido">
+        <h1 class = "Welcome">Welcome to Ruper-Shop, <span class = "username"></span>!</h1>
+        <p class = "description">We are glad to have you here. Explore our wide range of products and enjoy your shopping experience!</p>
+    </div>
+
+    <div class="products">
+        <div class="product">
+            <img src="imgs/ruperplazaold.png" alt="Product 1">
+            <h2>Brainrot SHOP STOCK</h2>
+            <p style="color:rgb(0, 255, 0); font-weight: bold;">Desde 0,50€!</p>
+            <button class="btn" onclick="location.href='brainrot.html'">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="imgs/ruperplazaold.png" alt="Product 2">
+            <h2>duelos shop ALL GUNS!</h2>
+            <p style="color:rgb(0, 255, 0); font-weight: bold;">Desde 0,60€!</p>
+            <button class="btn" onclick="location.href='duelos.html'">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="imgs/ruperplazaold.png" alt="Product 3">
+            <h2>camisetas ROBLOX</h2>
+            <p style="color:rgb(0, 255, 0); font-weight: bold;">Desde 0,50€!</p>
+            <button class="btn" onclick="location.href='ropaROBLOX.html'">Buy Now</button>
+        </div>
+    
+    <script>
+        document.querySelector(".username").textContent = "Guest";
+    function enterName() {
+        let name = prompt("Welcome to ruper shop! Please enter your name: ");
+        if (name){
+            document.querySelector(".username").textContent = name;
+        } else {
+            document.querySelector(".username").textContent = "Guest";
+        }
+    }
+</script>
+</body>
+</html>
